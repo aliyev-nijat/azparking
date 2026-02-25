@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: azparking
+  datasource:
+    url:
+    username:
+    password:
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
