@@ -1,4 +1,4 @@
-package az.nijat.azparking.entity.enums;
+package az.nijat.azparking.enums;
 
 public enum Role {
 
