@@ -58,7 +58,7 @@ public class UserParkEntity {
     private StartedWith startedWith;
 
     @ManyToOne
-    @JoinColumn(name = "payment_id")
+    @JoinColumn(name = "payment_type_id")
     private PaymentEntity payment;
 
     @Column(nullable = false)

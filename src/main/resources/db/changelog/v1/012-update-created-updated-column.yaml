@@ -1,0 +1,75 @@
+databaseChangeLog:
+  - changeSet:
+      id: 008
+      author: nijat
+      changes:
+        - renameColumn:
+            tableName: user_parks
+            oldColumnName: created
+            newColumnName: create_date
+        - renameColumn:
+            tableName: illegal_parks
+            oldColumnName: created
+            newColumnName: create_date
+        - renameColumn:
+            tableName: cars
+            oldColumnName: created
+            newColumnName: create_date
+        - renameColumn:
+            tableName: points
+            oldColumnName: created
+            newColumnName: create_date
+        - renameColumn:
+            tableName: payment_type
+            oldColumnName: created
+            newColumnName: create_date
+        - renameColumn:
+            tableName: users
+            oldColumnName: created
+            newColumnName: create_date
+        - renameColumn:
+            tableName: user_details
+            oldColumnName: created
+            newColumnName: create_date
+        - renameColumn:
+            tableName: user_type
+            oldColumnName: created
+            newColumnName: create_date
+        - renameColumn:
+            tableName: user_type
+            oldColumnName: type
+            newColumnName: name
+        - renameColumn:
+            tableName: payment_type
+            oldColumnName: type
+            newColumnName: name
+        - addColumn:
+            tableName: cars
+            columns:
+              - column:
+                  name: update_date
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: points
+            columns:
+              - column:
+                  name: update_date
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: payment_type
+            columns:
+              - column:
+                  name: update_date
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: users
+            columns:
+              - column:
+                  name: update_date
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: user_details
+            columns:
+              - column:
+                  name: update_date
+                  type: TIMESTAMP

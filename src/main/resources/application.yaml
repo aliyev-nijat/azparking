@@ -2,7 +2,7 @@ spring:
   application:
     name: azparking
   datasource:
-    url: jdbc:postgresql://localhost:5432/azparking_db
+    url: jdbc:postgresql://localhost:5432/azparking_db?currentSchema=update
     username: postgres
     password: 123456
     driver-class-name: org.postgresql.Driver

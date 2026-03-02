@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003
+      author: nijat
+      changes:
+        - renameColumn:
+            newColumnName: payment_type_id
+            oldColumnName: payment_id
+            tableName: user_parks

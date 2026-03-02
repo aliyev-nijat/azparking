@@ -1,0 +1,17 @@
+databaseChangeLog:
+  - changeSet:
+      id: 014
+      author: nijat
+      changes:
+        - addColumn:
+            tableName: user_details
+            columns:
+              - column:
+                  name: email
+                  type: varchar(255)
+              - column:
+                  name: phone_number
+                  type: varchar(255)
+              - column:
+                  name: doc_number
+                  type: varchar(255)

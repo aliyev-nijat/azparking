@@ -1,0 +1,41 @@
+databaseChangeLog:
+  - changeSet:
+      id: 010
+      author: nijat
+      changes:
+        - createTable:
+            tableName: user_type
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+              - column:
+                  name: type
+                  type: VARCHAR(255)
+              - column:
+                  name: created
+                  type: TIMESTAMP
+              - column:
+                  name: updated
+                  type: TIMESTAMP
+              - column:
+                  name: status
+                  type: BOOLEAN
+        - addColumn:
+            tableName: users
+            columns:
+              - column:
+                  name: user_type_id
+                  type: bigint
+        - addForeignKeyConstraint:
+            baseTableName: users
+            baseColumnNames: user_type_id
+            referencedTableName: user_type
+            referencedColumnNames: id
+            constraintName: fk_users_user_type
+        - dropColumn:
+            tableName: users
+            columnName: role

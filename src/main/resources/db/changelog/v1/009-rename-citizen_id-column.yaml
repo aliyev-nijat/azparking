@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003
+      author: nijat
+      changes:
+        - renameColumn:
+            newColumnName: user_details_id
+            oldColumnName: citizen_id
+            tableName: users
