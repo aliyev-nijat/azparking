@@ -19,7 +19,7 @@ import java.time.LocalDateTime;
 @Table(
         name = "user_parks"
 )
-public class UserPark {
+public class UserParkEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
