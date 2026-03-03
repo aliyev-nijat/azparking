@@ -36,11 +36,12 @@ public class IllegalParkEntity {
 
     @ManyToOne
     @JoinColumn(
-            name = "detected_by",
+            name = "user_id",
             nullable = false
     )
     private UserEntity detectedBy;
 
     @Column(nullable = false)
-    private LocalDateTime detectedTime;
+    private LocalDateTime detectedDate;
+    private LocalDateTime createDate;
 }

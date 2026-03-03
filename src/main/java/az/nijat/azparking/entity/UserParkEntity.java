@@ -48,10 +48,10 @@ public class UserParkEntity {
 
     @ManyToOne
     @JoinColumn(
-            name = "customer",
+            name = "user_id",
             nullable = false
     )
-    private UserEntity customer;
+    private UserEntity user;
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
@@ -59,7 +59,7 @@ public class UserParkEntity {
 
     @ManyToOne
     @JoinColumn(name = "payment_type_id")
-    private PaymentEntity payment;
+    private PaymentTypeEntity payment;
 
     @Column(nullable = false)
     private LocalDateTime started;

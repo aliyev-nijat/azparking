@@ -6,6 +6,7 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "zones")
@@ -17,4 +18,6 @@ public class ZoneEntity {
 
     @Column(nullable = false, unique = true)
     private String title;
+    private LocalDateTime createDate;
+    private Boolean status;
 }
