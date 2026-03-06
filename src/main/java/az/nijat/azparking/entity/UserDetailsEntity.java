@@ -10,18 +10,17 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
-
-import java.time.LocalDateTime;
+import java.time.LocalDate;
 
 @Entity
-@Table(name = "citizens",
+@Table(name = "user_details",
         check = {
         @CheckConstraint(
                 name = "chk_citizens_2",
                 constraint = "char_length(pin) = 7"
         )
 })
-public class CitizenEntity {
+public class UserDetailsEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -37,5 +36,10 @@ public class CitizenEntity {
             unique = true
     )
     private String pin;
-    private LocalDateTime birthDate;
+
+    @Column(name = "birth_date")
+    private LocalDate birthDate;
+    private String email;
+    private String phoneNumber;
+    private String docNumber;
 }

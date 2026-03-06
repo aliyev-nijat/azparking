@@ -1,0 +1,85 @@
+databaseChangeLog:
+  - changeSet:
+      id: 011
+      author: nijat
+      changes:
+        - addColumn:
+            tableName: cars
+            columns:
+              - column:
+                  name: created
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: illegal_parks
+            columns:
+              - column:
+                  name: created
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: payment_type
+            columns:
+              - column:
+                  name: created
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: points
+            columns:
+              - column:
+                  name: created
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: user_details
+            columns:
+              - column:
+                  name: created
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: user_parks
+            columns:
+              - column:
+                  name: created
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: users
+            columns:
+              - column:
+                  name: created
+                  type: TIMESTAMP
+        - addColumn:
+            tableName: zones
+            columns:
+              - column:
+                  name: created
+                  type: TIMESTAMP
+
+
+        - addColumn:
+            tableName: cars
+            columns:
+              - column:
+                  name: status
+                  type: BOOLEAN
+        - addColumn:
+            tableName: payment_type
+            columns:
+              - column:
+                  name: status
+                  type: BOOLEAN
+        - addColumn:
+            tableName: points
+            columns:
+              - column:
+                  name: status
+                  type: BOOLEAN
+        - addColumn:
+            tableName: users
+            columns:
+              - column:
+                  name: status
+                  type: BOOLEAN
+        - addColumn:
+            tableName: zones
+            columns:
+              - column:
+                  name: status
+                  type: BOOLEAN

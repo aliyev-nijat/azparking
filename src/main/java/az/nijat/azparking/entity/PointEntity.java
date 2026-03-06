@@ -8,6 +8,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "points",
@@ -23,9 +24,10 @@ public class PointEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-    private String address;
+    private Double hourlyFee;
     private Double latitude;
     private Double longitude;
+    private String address;
 
     @ManyToOne
     @JoinColumn(
@@ -33,5 +35,7 @@ public class PointEntity {
             nullable = false
     )
     private ZoneEntity zone;
-    private Double hourlyFee;
+    private LocalDateTime createDate;
+    private Boolean status;
+    private LocalDateTime updateDate;
 }

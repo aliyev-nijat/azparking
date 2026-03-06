@@ -1,0 +1,13 @@
+databaseChangeLog:
+  - changeSet:
+      id: 013
+      author: nijat
+      changes:
+        - renameColumn:
+            tableName: illegal_parks
+            oldColumnName: detected_time
+            newColumnName: detected_date
+        - renameColumn:
+            tableName: users
+            oldColumnName: phone_number
+            newColumnName: pin

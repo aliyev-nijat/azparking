@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002
+      author: nijat
+      changes:
+        - renameTable:
+            oldTableName: payments
+            newTableName: payment_type

@@ -1,17 +1,15 @@
 package az.nijat.azparking.entity;
 
-import az.nijat.azparking.enums.Role;
 import jakarta.persistence.CheckConstraint;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(
@@ -33,19 +31,23 @@ public class UserEntity {
             nullable = false,
             unique = true
     )
-    private String phoneNumber;
+    private String pin;
     private String password;
+
+    @ManyToOne
+    @JoinColumn(name = "user_details_id")
+    private UserDetailsEntity userDetails;
 
     @Column(nullable = false)
     private Double balance;
 
-    @Enumerated(EnumType.STRING)
-    private Role role;
+    @ManyToOne
+    private UserTypeEntity userType;
 
     @Column(nullable = false)
     private Boolean existsAppAccount;
 
-    @ManyToOne
-    @JoinColumn(name = "citizen_id")
-    private CitizenEntity citizen;
+    private LocalDateTime createDate;
+    private Boolean status;
+    private LocalDateTime updateDate;
 }

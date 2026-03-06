@@ -20,9 +20,8 @@ import jakarta.persistence.Table;
                 ),
                 @CheckConstraint(
                         name = "chk_cars_2",
-                        constraint = "char_length(serial_number) = 7"
+                        constraint = "char_length(registration_number) = 7"
                 )
-
         }
 )
 public class CarEntity {
@@ -37,12 +36,12 @@ public class CarEntity {
     private String model;
 
     @Column(nullable = false, unique = true)
-    private String serialNumber;
+    private String registrationNumber;
 
     @ManyToOne
     @JoinColumn(
-            name = "owner",
+            name = "user_id",
             nullable = false
     )
-    private UserEntity owner;
+    private UserEntity user;
 }

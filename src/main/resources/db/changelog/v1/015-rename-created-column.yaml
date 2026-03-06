@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - changeSet:
+      id: 015
+      author: nijat
+      changes:
+        - renameColumn:
+            newColumnName: create_date
+            oldColumnName: created
+            tableName: zones

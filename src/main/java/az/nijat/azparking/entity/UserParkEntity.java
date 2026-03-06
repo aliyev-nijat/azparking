@@ -19,7 +19,7 @@ import java.time.LocalDateTime;
 @Table(
         name = "user_parks"
 )
-public class UserPark {
+public class UserParkEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -48,18 +48,18 @@ public class UserPark {
 
     @ManyToOne
     @JoinColumn(
-            name = "customer",
+            name = "user_id",
             nullable = false
     )
-    private UserEntity customer;
+    private UserEntity user;
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private StartedWith startedWith;
 
     @ManyToOne
-    @JoinColumn(name = "payment_id")
-    private PaymentEntity payment;
+    @JoinColumn(name = "payment_type_id")
+    private PaymentTypeEntity payment;
 
     @Column(nullable = false)
     private LocalDateTime started;
